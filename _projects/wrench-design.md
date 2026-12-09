@@ -14,12 +14,6 @@ technologies: [Ansys, MATLAB, CAD, Granta]
 
 For my Mechanics of Materials class (MAE 3270) at Cornell University, our team analyzed and redesigned a torque wrench to meet requirements for strength, crack resistance, fatigue life, and deflection. We evaluated an M42 steel baseline, selected Aluminum 7068-T6511 for our design, and compared analytical calculations with finite element results in Ansys.
 
-My contribution focused on the **Ansys finite element analysis**, including the loading and support conditions, stress and deformation results, and comparison with the hand calculations.
-
-**Team:** Ari Ben-Zvi, Laya Gopalakrishnan, Samuel Smiley, and Charlotte Tama. Samuel worked on calculations, Ari on CAD and MATLAB calculations, Laya on Granta and material selection, and I worked on Ansys.
-
-**Course:** MAE 3270 — Mechanics of Materials. **Report date:** December 7, 2026.
-
 ### Table of Contents
 
 1. [Design Constraints](#design-constraints)
@@ -46,9 +40,10 @@ The wrench needed to withstand fully reversed loading while remaining flexible e
 | Crack safety factor, Xₖ | At least 2 for a 0.04 in (approximately 1 mm) crack |
 | Fatigue safety factor, Xₛ | At least 1.5 |
 
+
 ## Baseline Design Analysis
 
-We first evaluated the assignment's M42 steel baseline using hand-calculation relationships automated in a MATLAB script. The report notes that this script was developed with assistance from ChatGPT.
+We first evaluated the assignment's M42 steel baseline using hand-calculation relationships automated in a MATLAB script. 
 
 | Baseline input | Value |
 |---|---|
@@ -62,6 +57,7 @@ We first evaluated the assignment's M42 steel baseline using hand-calculation re
 | Fatigue strength at 100,000 cycles | 150 ksi at R = −1 |
 | Crack depth and geometry factor | a = 0.04 in; Y = 1.12 |
 
+
 The equivalent transverse force was 37.5 lbf. The section's second moment of area was 0.003797 in⁴ and its section modulus was 0.016875 in³. The calculations predicted a maximum nominal normal stress of **35.56 ksi**, a load-point deflection of **0.4214 in**, and a stress intensity of **14.1166 ksi√in**. Fully reversed loading gave a stress amplitude of 35.56 ksi and zero mean stress.
 
 | Analytical requirement | Baseline result | Outcome |
@@ -71,11 +67,13 @@ The equivalent transverse force was 37.5 lbf. The section's second moment of are
 | Fatigue safety factor ≥ 1.5 | 4.2188 | Pass |
 | Deflection ≥ 1 in | 0.4214 in | Fail |
 
-The baseline therefore did not meet all four requirements. Its handle volume was 3.6000 in³, with an estimated handle weight of 1.0440 lb and raw material cost of $6.26. The report classified the material as recyclable, with acceptable fresh-water corrosion resistance and average machinability.
+
+The baseline therefore did not meet all four requirements. Its handle volume was 3.6000 in³, with an estimated handle weight of 1.0440 lb and raw material cost of $6.26. 
+
 
 ## Material Selection and Geometry
 
-We selected **Aluminum 7068-T6511**. The material properties used in the report are summarized below.
+For our redesign, we selected **Aluminum 7068-T6511**. The material properties used in the report are summarized below.
 
 | Property | Reported range or value |
 |---|---|
@@ -168,7 +166,7 @@ I used Ansys to evaluate the baseline geometry and compare the finite element re
   <img src="{{ '/assets/images/wrench-design/baseline-stress-probe.jpeg' | relative_url }}" alt="Selected lower edge used to probe baseline bending stress." style="width: 100%; height: auto; border-radius: 8px;">
   <p class="caption" style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Figure 5. Baseline lower-edge stress probe, away from the drive stress concentration.</p>
 </div>
-<div style="max-width: 700px; margin: 1.5rem auto; text-align: center;">
+<div style="max-width: 350px; margin: 1.5rem auto; text-align: center;">
   <img src="{{ '/assets/images/wrench-design/baseline-probe-results.png' | relative_url }}" alt="Ansys tabulated baseline lower-edge stress probe results." style="width: 100%; height: auto; border-radius: 8px;">
   <p class="caption" style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Figure 6. Baseline stress probe results.</p>
 </div>
@@ -227,7 +225,7 @@ I modeled the drive as a **Fixed Support** in Ansys. A **30 lbf force** was appl
   <img src="{{ '/assets/images/wrench-design/custom-stress-probe.jpeg' | relative_url }}" alt="Lower edge of the aluminum wrench selected for a stress probe." style="width: 100%; height: auto; border-radius: 8px;">
   <p class="caption" style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Figure 15. Lower-edge stress probe for our design.</p>
 </div>
-<div style="max-width: 700px; margin: 1.5rem auto; text-align: center;">
+<div style="max-width: 350px; margin: 1.5rem auto; text-align: center;">
   <img src="{{ '/assets/images/wrench-design/custom-probe-results.png' | relative_url }}" alt="Ansys tabulated lower-edge stress probe results for the custom wrench." style="width: 100%; height: auto; border-radius: 8px;">
   <p class="caption" style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Figure 16. Custom design stress probe results.</p>
 </div>
@@ -277,10 +275,9 @@ Although our calculations used conservative values within the reported aluminum 
 
 ### Engineering Resources and Continuous Learning
 
-Experienced engineers, teammates, tool manuals, machining references, materials textbooks, and direct discussions of client needs are valuable sources for developing the required knowledge and skills.
+Experienced engineers, teammates, tool manuals, machining references, materials textbooks, and direct discussions of client needs are valuable sources for developing the required knowledge and skills. Engineering problems and technologies continually change, making lifelong learning essential. 
 
-Engineering problems and technologies continually change, making lifelong learning essential. Our team's reflection emphasized advanced study, learning from colleagues and supervisors, and keeping up with scientific and technological developments throughout our careers.
 
 ## Full Report
 
-[Read the original project report (PDF)]({{ '/assets/wrench-design-report.pdf' | relative_url }}) for the complete submitted calculations, MATLAB output, and figures.
+[Read the original project report (PDF)]({{ '/assets/wrench-design-report.pdf' | relative_url }}) for the complete calculations, MATLAB output, and figures.
