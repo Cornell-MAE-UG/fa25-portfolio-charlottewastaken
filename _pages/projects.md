@@ -32,6 +32,7 @@ permalink: /projects/
     </div>
     <div class="gallery-item">
       <a href="{{ '/projects/fluid-dynamics-dissection/' | relative_url }}">
+        <img src="{{ '/assets/images/fmd.png' | relative_url }}" alt="Fluid Dynamics Dissection — carburetor diagram" />
         <p>Fluid Dynamics Dissection</p>
       </a>
     </div>

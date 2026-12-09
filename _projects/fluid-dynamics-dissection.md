@@ -7,8 +7,8 @@ technologies: [None]
 ---
   <div style="max-width: 500px; margin: 1.5rem auto; text-align: center;">
   <img 
-    src="{{ '/assets/images/p1.png' | relative_url }}" 
-    alt="Cover photo"
+    src="{{ '/assets/images/fmd.png' | relative_url }}"
+    alt="Carburetor diagram showing airflow through the venturi and the fuel metering chamber"
     style="width: 100%; height: auto; border-radius: 8px;"
   >
 </div> 
@@ -19,4 +19,4 @@ For my introductory Fluid Mechanics course, I completed a "Fluid Mechanical Diss
 
 Our compiled our analysis into a 5-minute video. Please enjoy!
 
-https://www.youtube.com/watch?v=hmDie4D2hu8 
+https://www.youtube.com/watch?v=hmDie4D2hu8
