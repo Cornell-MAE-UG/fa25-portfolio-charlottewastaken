@@ -12,7 +12,9 @@ technologies: [Ansys, MATLAB, CAD, Granta]
 
 ## Introduction
 
-For my Mechanics of Materials class (MAE 3270) at Cornell University, our team analyzed and redesigned a torque wrench to meet requirements for strength, crack resistance, fatigue life, and deflection. We evaluated an M42 steel baseline, selected Aluminum 7068-T6511 for our design, and compared analytical calculations with finite element results in Ansys.
+For my Mechanics of Materials class (MAE 3270) at Cornell University, I worked with classmates to analyze and redesign a torque wrench to meet requirements for strength, crack resistance, fatigue life, and deflection. We evaluated an M42 steel baseline, selected Aluminum 7068-T6511 for our design, and compared analytical calculations with finite element results in Ansys.
+
+I collaborated with Ari Ben-Zvi, Laya Gopalakrishnan, and Sam Smiley to conduct this project. 
 
 ### Table of Contents
 
