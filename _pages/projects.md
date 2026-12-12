@@ -7,6 +7,12 @@ permalink: /projects/
 <div class="gallery-container">
   <div class="project-gallery">
     <div class="gallery-item">
+      <a href="{{ '/projects/system-dynamics/' | relative_url }}">
+        <img src="{{ '/assets/images/system-dynamics/figure-2.png' | relative_url }}" alt="System Dynamics — aircraft coordinate axes" />
+        <p>System Dynamics</p>
+      </a>
+    </div>
+    <div class="gallery-item">
       <a href="{{ '/projects/wrench-design/' | relative_url }}">
         <img src="{{ '/assets/images/wrench-design/custom-deformation.jpeg' | relative_url }}" alt="Wrench Design — Ansys deformation analysis" />
         <p>Wrench Design</p>
